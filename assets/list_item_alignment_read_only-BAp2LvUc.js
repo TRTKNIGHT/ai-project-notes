@@ -1,0 +1,1 @@
+var e=[`left`,`center`,`right`];function t(e){return`trilium-list-item-aligned-${e}`}function n(t){return e.includes(t)}function r(n){for(let r of n.querySelectorAll(`li`)){let n=r.querySelector(`:scope > p`)?.style.textAlign;for(let i of e)r.classList.toggle(t(i),i===n)}}export{n as i,r as n,t as r,e as t};
